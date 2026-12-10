@@ -4,7 +4,7 @@
 
 
 
-- 🔭 I’m currently working on **My Bachelor Degree** with 102/120 credits complete.
+- 🔭 I’m currently working on **My Bachelor Degree** with 120/120 credits complete. Completing my capstone class by the end of January 2027!
 
 - 🌱 I’m currently learning **Python, RStudio, SQL,**
    - NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, TensorFlow, Keras, PyMC, ArviZ
